@@ -20,7 +20,7 @@ class MediaPlayer
     static constexpr size_t kMaxName    = 256;
     static constexpr size_t kRingFrames = 1024;
 
-    /** Mounts the SD card (SDMMC, 4-bit, fast). */
+    /** Mounts the SD card (SDMMC, 1-bit, fast). */
     bool Init();
 
     /** Scans a directory for playable files. */

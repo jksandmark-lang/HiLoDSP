@@ -48,7 +48,7 @@ bool MediaPlayer::Init()
 {
     SdmmcHandler::Config cfg;
     cfg.Defaults();
-    cfg.width = SdmmcHandler::BusWidth::BITS_4;
+    cfg.width = SdmmcHandler::BusWidth::BITS_1;
     cfg.speed = SdmmcHandler::Speed::FAST;
 
     if(sd_.Init(cfg) != SdmmcHandler::Result::OK)

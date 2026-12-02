@@ -69,7 +69,7 @@ breakout DI  ──► D5   (CMD)
 breakout DO  ──► D4   (DAT0)
 ```
 
-Set the bus width accordingly in `MediaPlayer::Init()`:
+`MediaPlayer::Init()` uses 1-bit SDMMC for this wiring:
 
 ```cpp
 cfg.width = SdmmcHandler::BusWidth::BITS_1;
